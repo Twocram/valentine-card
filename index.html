@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For You, Vika</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;600;700&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="hearts-container" id="heartsContainer"></div>
+    <div class="sparkle-container" id="sparkleContainer"></div>
+
+    <div class="main-content">
+        <div class="card">
+            <div class="envelope" id="envelope">
+                <div class="envelope-flap"></div>
+                <div class="envelope-body">
+                    <p class="envelope-text">Tap to open</p>
+                </div>
+            </div>
+
+            <div class="letter" id="letter">
+                <h1 class="title">My Dearest Vika</h1>
+
+                <div class="heart-icon">
+                    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <linearGradient id="heartGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" style="stop-color:#ff4757"/>
+                                <stop offset="100%" style="stop-color:#ff6b81"/>
+                            </linearGradient>
+                        </defs>
+                        <path d="M50,88 C50,88 8,62 8,35 C8,20 18,10 30,10 C42,10 50,22 50,22 C50,22 58,10 70,10 C82,10 92,20 92,35 C92,62 50,88 50,88 Z"
+                              fill="url(#heartGrad)" class="beating-heart"/>
+                    </svg>
+                </div>
+
+                <div class="message">
+                    <p class="main-text">You make my world brighter</p>
+                    <p class="love-text">
+                        Your smile is my favorite thing. Every day with you feels like magic.
+                    </p>
+                    <p class="signature">Forever yours</p>
+                </div>
+
+<button class="surprise-btn" id="surpriseBtn">
+                    <span class="btn-text">A little surprise for you</span>
+                    <span class="btn-hearts">~</span>
+                </button>
+
+                <div class="hidden-message" id="hiddenMessage">
+                    <p>Vika, you're not just my Valentine...</p>
+                    <p class="reveal-text">You're my whole world!</p>
+                    <div class="cute-pug" id="cutePug">
+                        <div class="pug">
+                            <div class="pug-ear left"></div>
+                            <div class="pug-ear right"></div>
+                            <div class="pug-face">
+                                <div class="pug-forehead"></div>
+                                <div class="pug-eye left">
+                                    <div class="pug-pupil"></div>
+                                </div>
+                                <div class="pug-eye right">
+                                    <div class="pug-pupil"></div>
+                                </div>
+                                <div class="pug-muzzle">
+                                    <div class="pug-nose"></div>
+                                    <div class="pug-tongue"></div>
+                                </div>
+                            </div>
+                            <div class="pug-body">
+                                <div class="pug-heart">
+                                    <svg viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                                        <path d="M50,88 C50,88 8,62 8,35 C8,20 18,10 30,10 C42,10 50,22 50,22 C50,22 58,10 70,10 C82,10 92,20 92,35 C92,62 50,88 50,88 Z"
+                                              fill="#ff6b81"/>
+                                    </svg>
+                                </div>
+                                <div class="pug-paw left"></div>
+                                <div class="pug-paw right"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
